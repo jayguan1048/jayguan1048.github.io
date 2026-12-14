@@ -3,8 +3,8 @@ layout: essay
 type: essay
 title: "Effort Estimation: Learning One's Own Abilities"
 # All dates must be YYYY-MM-DD format!
-date: 2026-05-5
-published: false
+date: 2026-12-13
+published: true
 labels:
   - Effort Estimation
 ---
