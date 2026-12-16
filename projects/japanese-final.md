@@ -4,7 +4,7 @@ type: project
 image: myFiles/KR01-MetalCluster_Hopper_Progrisekey_29.png
 title: "Japanese Final"
 date: 2025
-published: true
+published: false
 labels:
   - Japanese
 summary: "The final project for my High School Japanese class."
