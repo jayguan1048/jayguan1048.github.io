@@ -3,8 +3,8 @@ layout: essay
 type: essay
 title: "Software Engineering Concepts"
 # All dates must be YYYY-MM-DD format!
-date: 2026-05-13
-published: false
+date: 2026-12-15
+published: True
 labels:
   - Software Engineering
 ---
@@ -20,6 +20,8 @@ The underlying idea behind this concept is just basic tidiness and consideration
 ## Agile Project Management
 
 In a similar vein Agile Project Management is an organization method to help work towards a goal by breaking it down into smaller goals. In the course I took, we focused on Issue Driven Project Management, which was an organization style for smaller groups to work towards developing software. The basic idea was regular meetings at least twice a week, divinding work into smaller tasks that would be completed in regular intervals of a few days, proper documentation, and individual work ethic. In this style, every member is constantly working on something and is able to regularly communicate and share results to work towards a bigger goal. Each step pushing the project a little futher along. This is just good planning and organization to work towards a goal that encourages efficient teamwork and procrasting as little as possible. This is just another important aspect of life. Things keep moving, and we all have to keep moving forward and completing our goals. Even if an issue seems so large and insurmountable, we can always break it down and take it a little at a time.
+
+<img width="600px" class="rounded float-start pe-4" src="../img/314 example.png">
 
 ## Conclusion
 
